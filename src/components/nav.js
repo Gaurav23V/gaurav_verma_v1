@@ -202,7 +202,7 @@ const Nav = ({ isHome }) => {
   const ResumeLink = (
     <a
       className="resume-button"
-      href="https://drive.google.com/file/d/142tr_YkqugjBU7TQ77I-qQMSLac_lrnU/view?usp=sharing"
+      href="/resume.pdf"
       target="_blank"
       rel="noopener noreferrer"
     >

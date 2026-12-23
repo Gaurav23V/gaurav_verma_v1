@@ -42,11 +42,6 @@ const StyledHeroSection = styled.section`
     font-size: var(--fz-lg);
     line-height: 1.5;
   }
-
-  .email-link {
-    ${({ theme }) => theme.mixins.bigButton};
-    margin-top: 50px;
-  }
 `;
 
 const Hero = () => {
@@ -59,27 +54,17 @@ const Hero = () => {
 
   const one = <h1>Hi, my name is</h1>;
   const two = <h2 className="big-heading">Gaurav Verma.</h2>;
-  const three = <h3 className="big-heading">I love exploring new tech</h3>;
+  const three = <h3 className="big-heading">I build backend systems and data platforms.</h3>;
   const four = (
     <>
       <p>
-        Full-Stack Developer passionate about building scalable and fast
-        backend systems and data pipelines.
+        Backend Engineer at OnePercent Club in Bengaluru — Go, MongoDB,
+        ClickHouse.
       </p>
     </>
   );
-  const five = (
-    <a
-      className="email-link"
-      href="https://gaurav23v.hashnode.dev/"
-      target="_blank"
-      rel="noreferrer"
-    >
-      Check out my Blog!
-    </a>
-  );
 
-  const items = [one, two, three, four, five];
+  const items = [one, two, three, four];
 
   return (
     <StyledHeroSection>

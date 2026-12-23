@@ -65,9 +65,9 @@ const Contact = () => {
       <h2 className="title">Get In Touch</h2>
 
       <p>
-        I am currently seeking internship opportunities in Machine Learning and
-        Software Development roles. If you&apos;re looking for someone eager to
-        learn and contribute, I would love to connect with you!
+        I&apos;m currently a Backend Engineer at OnePercent Club. If you&apos;re
+        hiring for backend or data-infrastructure roles — remote, or
+        US/UK/Singapore/Canada-based teams — I&apos;d love to hear from you!
       </p>
 
       {/* No changes to the email link */}

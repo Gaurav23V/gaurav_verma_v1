@@ -1,5 +1,5 @@
 ---
-date: "1"
+date: "3"
 title: "TexForge"
 cover: "texforge.png"
 github: "https://github.com/Gaurav23V/texforge-frontend"

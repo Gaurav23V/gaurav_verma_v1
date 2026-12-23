@@ -7,16 +7,8 @@ module.exports = {
         url: 'https://github.com/gaurav23v',
       },
       {
-        name: 'Instagram',
-        url: 'https://www.instagram.com/gaurav23v',
-      },
-      {
         name: 'Twitter',
         url: 'https://twitter.com/gaurav23v',
-      },
-      {
-        name: 'Linkedin',
-        url: 'https://www.linkedin.com/in/gaurav-verma-7ab556289/',
       },
     ],
   
